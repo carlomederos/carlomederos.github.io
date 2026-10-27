@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carlo Mederos</title>
+<meta name="description" content="Carlo Mederos — web and mobile developer based in Jalisco, Mexico.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #000000;
+    --text: #ededed;
+    --muted: #8a8a8a;
+    --faint: #555555;
+    --border: #1f1f1f;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: Inter, system-ui, sans-serif;
+    font-size: 16px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--text); text-decoration: none; }
+  .wrap { max-width: 680px; margin: 0 auto; padding: 0 20px; }
+  .mono { font-family: "JetBrains Mono", monospace; }
+
+  header { padding: 96px 0 64px; }
+  h1 { font-size: 32px; font-weight: 600; letter-spacing: -0.02em; }
+  .role { color: var(--muted); margin-top: 4px; }
+  .intro { margin-top: 28px; color: var(--muted); max-width: 560px; }
+
+  section { padding: 40px 0; border-top: 1px solid var(--border); }
+  h2 {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 13px; font-weight: 400;
+    color: var(--faint); text-transform: uppercase; letter-spacing: .1em;
+    margin-bottom: 24px;
+  }
+
+  .project h3 { font-size: 20px; font-weight: 600; }
+  .project .meta { color: var(--faint); font-size: 13px; margin-top: 2px; }
+  .project p { color: var(--muted); margin-top: 14px; }
+  .stack { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+  .stack span {
+    font-family: "JetBrains Mono", monospace; font-size: 12px;
+    color: var(--muted); border: 1px solid var(--border);
+    padding: 3px 10px; border-radius: 4px;
+  }
+  .project-links { display: flex; gap: 24px; margin-top: 22px; }
+
+  .arrow { border-bottom: 1px solid var(--faint); padding-bottom: 1px; transition: border-color .15s; }
+  .arrow::after { content: " ↗"; color: var(--faint); }
+  .arrow:hover { border-color: var(--text); }
+
+  .points { margin-top: 16px; padding-left: 18px; color: var(--muted); }
+  .points li { margin-top: 4px; }
+  .points li::marker { color: var(--faint); }
+
+  .rows { list-style: none; }
+  .rows li {
+    display: grid; grid-template-columns: 120px 1fr; gap: 16px;
+    padding: 12px 0; border-bottom: 1px solid var(--border);
+  }
+  .rows li:last-child { border-bottom: none; }
+  .rows .label { color: var(--faint); font-size: 14px; padding-top: 1px; }
+  .rows a, .rows .value { overflow-wrap: anywhere; }
+  .rows .sub { color: var(--muted); font-size: 14px; }
+
+  footer { padding: 40px 0 64px; border-top: 1px solid var(--border); color: var(--faint); font-size: 13px; }
+
+  @media (max-width: 520px) {
+    header { padding: 64px 0 48px; }
+    .rows li { grid-template-columns: 1fr; gap: 2px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Carlo Mederos</h1>
+    <div class="role">Web &amp; Mobile Developer</div>
+    <p class="intro">I build web and iOS applications. Currently studying Information Technologies (LTIN) at the University of Guadalajara. Based in Jalisco, Mexico.</p>
+  </header>
+
+  <section>
+    <h2>Work</h2>
+    <article class="project">
+      <h3>PawFund</h3>
+      <div class="meta mono">iOS app · Web</div>
+      <p>A donation platform that helps animal shelters in Mexico get financial and material support. Inspired by Kickstarter, shelters create specific campaigns — money, food, supplies or veterinary care — and donors contribute directly from the app.</p>
+      <ul class="points">
+        <li>Native iOS app built with SwiftUI using an MVVM architecture, maps and push notifications.</li>
+        <li>Web version built with Next.js, React and Tailwind CSS in a Turborepo monorepo.</li>
+        <li>Supabase for authentication, database and storage; Stripe for payments.</li>
+      </ul>
+      <div class="stack">
+        <span>Swift</span>
+        <span>SwiftUI</span>
+        <span>TypeScript</span>
+        <span>Next.js</span>
+        <span>Supabase</span>
+        <span>Stripe</span>
+      </div>
+      <div class="project-links">
+        <a class="arrow" href="https://github.com/carlomederos/PawFund" target="_blank" rel="noopener">iOS source</a>
+        <a class="arrow" href="https://github.com/carlomederos/PawFundWeb" target="_blank" rel="noopener">Web source</a>
+      </div>
+    </article>
+  </section>
+
+  <section>
+    <h2>Skills &amp; Tools</h2>
+    <ul class="rows">
+      <li><span class="label">Languages</span><span class="value">Swift, TypeScript, JavaScript, Kotlin, Python, SQL, HTML &amp; CSS</span></li>
+      <li><span class="label">Mobile</span><span class="value">SwiftUI (iOS), Jetpack Compose (Android), Retrofit, MVVM</span></li>
+      <li><span class="label">Web</span><span class="value">Next.js, React, Tailwind CSS, React Query, Zustand, Flask</span></li>
+      <li><span class="label">Data &amp; APIs</span><span class="value">Supabase, PostgreSQL, MySQL, SQLAlchemy, REST APIs, Stripe</span></li>
+      <li><span class="label">Tools</span><span class="value">Git, GitHub, Xcode, Android Studio, VS Code, Turborepo</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <ul class="rows">
+      <li><span class="label">Current</span><span class="value">B.S. in Information Technologies (LTIN)<br><span class="sub">University of Guadalajara</span></span></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <ul class="rows">
+      <li><span class="label">Email</span><a class="arrow" href="mailto:carlorolandom@gmail.com">carlorolandom@gmail.com</a></li>
+      <li><span class="label">GitHub</span><a class="arrow" href="https://github.com/carlomederos" target="_blank" rel="noopener">github.com/carlomederos</a></li>
+      <li><span class="label">LinkedIn</span><a class="arrow" href="https://www.linkedin.com/in/carlo-mederos-92a941391" target="_blank" rel="noopener">linkedin.com/in/carlo-mederos</a></li>
+      <li><span class="label">Location</span><span class="value">Cocula, Jalisco, Mexico</span></li>
+    </ul>
+  </section>
+
+  <footer class="mono">© <span id="year"></span> Carlo Mederos</footer>
+</div>
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>

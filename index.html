@@ -42,6 +42,7 @@
     margin-bottom: 24px;
   }
 
+  .project + .project { margin-top: 56px; }
   .project h3 { font-size: 20px; font-weight: 600; }
   .project .meta { color: var(--faint); font-size: 13px; margin-top: 2px; }
   .project p { color: var(--muted); margin-top: 14px; }
@@ -89,6 +90,29 @@
 
   <section>
     <h2>Work</h2>
+    <article class="project">
+      <h3>Nexus Library</h3>
+      <div class="meta mono">Android app · Open source</div>
+      <p>A console-style game library for Android. It brings installed games and emulator ROMs together in one place, with automatic cover art, play-time stats and a Game Booster that sets up the phone every time you press Play.</p>
+      <ul class="points">
+        <li>Native Android app built with Kotlin and Jetpack Compose in a multi-module architecture with Hilt, Room and WorkManager.</li>
+        <li>Opens ROMs directly in 13 emulators such as RetroArch, PPSSPP and Dolphin, with full gamepad navigation.</li>
+        <li>Cover art from SteamGridDB and libretro, descriptions from Wikipedia, home screen widgets built with Glance and a Quick Settings tile.</li>
+      </ul>
+      <div class="stack">
+        <span>Kotlin</span>
+        <span>Jetpack Compose</span>
+        <span>Room</span>
+        <span>Hilt</span>
+        <span>Ktor</span>
+        <span>Glance</span>
+      </div>
+      <div class="project-links">
+        <a class="arrow" href="https://github.com/carlomederos/nexus-library" target="_blank" rel="noopener">Source</a>
+        <a class="arrow" href="https://github.com/carlomederos/nexus-library/releases/latest/download/NexusLibrary.apk">Download APK</a>
+      </div>
+    </article>
+
     <article class="project">
       <h3>PawFund</h3>
       <div class="meta mono">iOS app · Web</div>

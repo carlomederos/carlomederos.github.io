@@ -2,6 +2,13 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script>
+  // The site moved to Cloudflare; send visitors of the old GitHub Pages URL there.
+  if (location.hostname === "carlomederos.github.io") {
+    location.replace("https://portafolio.carlomederos.workers.dev" + location.pathname + location.search + location.hash);
+  }
+</script>
+<link rel="canonical" href="https://portafolio.carlomederos.workers.dev/">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Carlo Mederos</title>
 <meta name="description" content="Carlo Mederos — web and mobile developer based in Jalisco, Mexico.">
